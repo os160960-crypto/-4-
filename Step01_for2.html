@@ -1,0 +1,52 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step01_for2.html</title>
+</head>
+<body>
+    <div>div1</div>
+    <div>div2</div>
+    <div>div3</div>
+    <div>div4</div>
+    <div>div5</div>
+    <div>div6</div>
+    <div>div7</div>
+    <div>div8</div>
+    <div>div9</div>
+    <div>div10</div>
+    <div>div11</div>
+    <button id="changeBtn">CHANGE</button>
+    <button id="changeBtn2">CHANG2</button>
+    <script>
+        document.getElementById("changeBtn")
+        .addEventListener('click', function() {
+            document.querySelectorAll('짱구')
+            for (var i = 0; i<11 ; i++) {
+                document.querySelectorAll('div')[i].innerHTML = "짱구";
+            }
+        });
+        /*
+            
+        */
+        document.getElementById("changeBtn2")
+        .addEventListener('click', function() {
+            var divs = document.querySelectorAll('div');
+            console.log(divs.length);
+            for (var i = 0; i < divs.length; i++) {
+                divs[i].innerHTML = "짱구";
+            }
+        });
+     /*
+       // 모든 div의 innerHTML을 "짱구"로 바꿔라
+            var div = document.querySelectorAll('div');
+            for (var i = 0; i < div.length; i++) {
+                div[i].innerHTML = "짱구";
+            }
+        });
+    */
+
+    </script>
+</body>
+</html>

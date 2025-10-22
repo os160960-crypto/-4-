@@ -1,0 +1,26 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Step03_Array3숙제.html</title>
+</head>
+<body>
+    <input type="text" id="inputMsg" />
+    <button onclick="send()">전송</button>
+    <script>
+        var msgs = [];
+        var send = function(){
+            var msg = document.querySelector('#inputMsg').value;
+            // 2. 배열에 저장한다.
+            msgs.push(msg);
+            // 3. alert로 '배열에 저장했습니다.'
+            alert('배열에 저장했습니다.');
+            // 4. 콘솔창에 msgs출력
+            console.log(msgs);
+            // 5. input에 입력한 내용삭제
+            document.querySelector('#inputMsg').value = '';
+        }
+    </script>
+</body>
+</html>
